@@ -1,0 +1,18 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+  <!-- Red bookmark shape -->
+  <path d="M 8 6 L 24 6 L 24 36 L 16 28 L 8 36 Z" fill="#FF5546"/>
+  
+  <!-- Blue circle with plus signs -->
+  <circle cx="30" cy="18" r="14" fill="#001F5C"/>
+  
+  <!-- Plus signs inside circle -->
+  <g stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" opacity="0.4">
+    <!-- Plus 1 -->
+    <line x1="24" y1="14" x2="28" y2="14"/>
+    <line x1="26" y1="12" x2="26" y2="16"/>
+    
+    <!-- Plus 2 -->
+    <line x1="32" y1="20" x2="36" y2="20"/>
+    <line x1="34" y1="18" x2="34" y2="22"/>
+  </g>
+</svg>
